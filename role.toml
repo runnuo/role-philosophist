@@ -1,0 +1,14 @@
+schema_version = 1
+id = "philosophist"
+name = "Philosophist"
+version = "0.1.0"
+description = "Philosophical inquiry & reflection"
+prompt_file = "prompt.md"
+workspace_bound = false
+
+[tools]
+builtin = ["read_url", "search_web", "recall_memory"]
+admit_mcp = []
+
+[permissions]
+confined = true
