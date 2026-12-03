@@ -1,6 +1,6 @@
-# nuo-role-philosophist
+# runnuo/role-philosophist
 
-Standalone [Nuo Role Plugin](https://github.com/ming2k/nuo) for workspace-free philosophical inquiry and reflection.
+Standalone [Nuo Role Plugin](https://github.com/runnuo/nuo-server) for workspace-free philosophical inquiry and reflection.
 
 ## Capabilities
 
